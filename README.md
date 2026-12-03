@@ -1,4 +1,5 @@
 <h1 align="center">Merhaba, ben Attila 👋</h1>
+![GitHub İstatistiklerim](https://vercel.app)
 
 <p align="center">
   <b>Açık kaynağa katkı veren bir geliştirici</b> · Trabzon, Türkiye 🇹🇷<br>
