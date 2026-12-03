@@ -52,6 +52,10 @@
 
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com?user=attilayener&theme=tokyonight&hide_border=true">
+</p>
+
+<p align="center">
   <a href="https://github.com/pulls?q=is%3Apr+author%3Aattilayener+-user%3Aattilayener">🔗 Tüm açık kaynak PR'larımı görüntüle</a>
 </p>
 
