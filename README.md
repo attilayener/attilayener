@@ -49,11 +49,7 @@
 
 ## 🏆 Açık kaynak katkı istatistiklerim
 
-<p align="center">
-  <img src="https://img.shields.io/github/issues-search?query=author%3Aattilayener%20is%3Apr%20is%3Amerged%20-user%3Aattilayener&label=Birle%C5%9Ftirilen%20PR&style=for-the-badge&color=8957e5&logo=git-merge&logoColor=white">
-  <img src="https://img.shields.io/github/issues-search?query=author%3Aattilayener%20is%3Apr%20is%3Aopen%20-user%3Aattilayener&label=A%C3%A7%C4%B1k%20PR&style=for-the-badge&color=2ea043&logo=github&logoColor=white">
-  <img src="https://img.shields.io/github/issues-search?query=author%3Aattilayener%20is%3Aissue%20-user%3Aattilayener&label=A%C3%A7t%C4%B1%C4%9F%C4%B1m%20Issue&style=for-the-badge&color=d29922&logo=github&logoColor=white">
-</p>
+
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=attilayener&show_icons=true&theme=tokyonight&hide_border=true&show=prs_merged,prs_merged_percentage,reviews&include_all_commits=true&rank_icon=github">
