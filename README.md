@@ -52,15 +52,6 @@
 
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=attilayener&show_icons=true&theme=tokyonight&hide_border=true&show=prs_merged,prs_merged_percentage,reviews&include_all_commits=true&rank_icon=github">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=attilayener&layout=compact&theme=tokyonight&hide_border=true">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=attilayener&theme=tokyonight&hide_border=true">
-</p>
-
-<p align="center">
   <a href="https://github.com/pulls?q=is%3Apr+author%3Aattilayener+-user%3Aattilayener">🔗 Tüm açık kaynak PR'larımı görüntüle</a>
 </p>
 
