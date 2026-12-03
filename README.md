@@ -15,9 +15,16 @@
 
 ## 🌱 Şu an ne yapıyorum?
 
-- 🤝 Açık kaynak projelere katkı veriyorum (Pull Request, bug fix, dokümantasyon)
-- 📚 [Şu an öğrendiğin teknoloji] öğreniyorum
-- 💡 [Üzerinde çalıştığın proje] üzerinde çalışıyorum
+- 🤝 **Açık kaynak projelere katkı veriyorum:** Pull Request, bug fix ve dokümantasyon geliştirme
+- 🔍 **Başkalarının kodunu okuyarak öğreniyorum:** [BEEP](https://github.com/beepnl/BEEP), [TinaCMS](https://github.com/tinacms/tinacms) gibi gerçek projelerin yapısını inceliyorum
+- 🎯 **Hedefim:** Katkı verdiğim projelerde daha fazla kod birleştirilmesi (merged PR) ve kalıcı bir katkıcı olmak
+- 💬 **Yeni katkıcılarla tanışmaya açığım:** Issue'larda ve PR'larda birlikte çalışmaktan memnuniyet duyarım
+
+## 📈 Öğrenme hedeflerim
+
+- [ ] İlk "good first issue" katkımı tamamlamak
+- [ ] Bir projede dokümantasyon iyileştirmesi yapmak
+- [ ] Kendi açık kaynak projemi başlatmak
 
 ## 🧰 Teknolojiler
 
@@ -40,11 +47,25 @@
 | [TinaCMS](https://github.com/tinacms/tinacms) | Markdown destekli açık kaynak headless CMS |
 | [PySmartHome-PC](https://github.com/mehrdadmb2/PySmartHome-PC) | ESP32 sensörlü akıllı ev sistemi |
 
-## 📊 GitHub istatistiklerim
+## 🏆 Açık kaynak katkı istatistiklerim
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=attilayener&show_icons=true&theme=tokyonight&hide_border=true">
+  <img src="https://img.shields.io/github/issues-search?query=author%3Aattilayener%20is%3Apr%20is%3Amerged%20-user%3Aattilayener&label=Birle%C5%9Ftirilen%20PR&style=for-the-badge&color=8957e5&logo=git-merge&logoColor=white">
+  <img src="https://img.shields.io/github/issues-search?query=author%3Aattilayener%20is%3Apr%20is%3Aopen%20-user%3Aattilayener&label=A%C3%A7%C4%B1k%20PR&style=for-the-badge&color=2ea043&logo=github&logoColor=white">
+  <img src="https://img.shields.io/github/issues-search?query=author%3Aattilayener%20is%3Aissue%20-user%3Aattilayener&label=A%C3%A7t%C4%B1%C4%9F%C4%B1m%20Issue&style=for-the-badge&color=d29922&logo=github&logoColor=white">
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=attilayener&show_icons=true&theme=tokyonight&hide_border=true&show=prs_merged,prs_merged_percentage,reviews&include_all_commits=true&rank_icon=github">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=attilayener&layout=compact&theme=tokyonight&hide_border=true">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=attilayener&theme=tokyonight&hide_border=true">
+</p>
+
+<p align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Aattilayener+-user%3Aattilayener">🔗 Tüm açık kaynak PR'larımı görüntüle</a>
 </p>
 
 ## 🤝 Birlikte çalışalım
