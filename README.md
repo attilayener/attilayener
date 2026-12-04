@@ -34,16 +34,8 @@
 
 ## 🌍 Open-source contributions
 
-<!--STATS:START-->
-<p align="center"><b>0</b> merged PRs &nbsp;·&nbsp; <b>0</b> open PRs &nbsp;·&nbsp; <b>0</b> projects &nbsp;·&nbsp; <b>0</b> issues opened</p>
-<!--STATS:END-->
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/oss-activity-dark.svg">
-    <img alt="Open-source contributions per month" src="assets/oss-activity-light.svg" width="720">
-  </picture>
-</p>
+
 
 ### Projects I've contributed to
 
