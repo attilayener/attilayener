@@ -3,8 +3,8 @@
 
 What it does (standard library only, no pip install needed):
   1. Finds every pull request / issue you opened in repositories you do NOT own.
-  2. Rewrites the stats line and the project table between the markers in README.md.
-  3. Draws a minimal x-y line chart (last 12 months) as two SVG files (light + dark).
+  2. Rewrites the stats line and the project table between the markers in README.md (optional sections are skipped if their markers are missing).
+  3. Draws a minimal x-y line chart (last 12 months) as two SVG files (light + dark), only when the README references the chart assets.
 
 Run by .github/workflows/update-profile.yml, but it also works locally:
   GITHUB_TOKEN=... GH_USER=attilayener python scripts/update_profile.py
@@ -158,7 +158,9 @@ def replace_between(text, tag, content):
     start, end = f"<!--{tag}:START-->", f"<!--{tag}:END-->"
     pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.DOTALL)
     if not pattern.search(text):
-        sys.exit(f"Marker {start} ... {end} not found in README.md")
+        # Optional sections (e.g. STATS after a README redesign) are skipped, not fatal.
+        print(f"warning: marker {start} ... {end} not found, skipping", file=sys.stderr)
+        return text
     return pattern.sub(lambda _m: f"{start}\n{content}\n{end}", text)
 
 
@@ -251,12 +253,15 @@ def main():
     text = replace_between(text, "PROJECTS", projects_block(repos))
     README.write_text(text, encoding="utf-8")
 
-    buckets, values = monthly_counts(prs + issues, now)
-    ASSETS.mkdir(exist_ok=True)
-    for theme in THEMES:
-        (ASSETS / f"oss-activity-{theme}.svg").write_text(build_svg(buckets, values, theme), encoding="utf-8")
+    monthly_values = None
+    # Only render the chart if the README references it; avoids committing unused assets.
+    if "assets/oss-activity-light.svg" in text:
+        buckets, monthly_values = monthly_counts(prs + issues, now)
+        ASSETS.mkdir(exist_ok=True)
+        for theme in THEMES:
+            (ASSETS / f"oss-activity-{theme}.svg").write_text(build_svg(buckets, monthly_values, theme), encoding="utf-8")
 
-    print(f"{len(prs)} PRs, {len(issues)} issues, {len(repos)} projects, monthly = {values}")
+    print(f"{len(prs)} PRs, {len(issues)} issues, {len(repos)} projects, monthly = {monthly_values}")
 
 
 if __name__ == "__main__":
