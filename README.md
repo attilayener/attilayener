@@ -34,9 +34,9 @@
 | [TanbirRamim/skill-trigger-bench](https://github.com/TanbirRamim/skill-trigger-bench/pulls?q=is%3Apr+author%3Aattilayener) | 2 | 0 | Find out if your Claude Code / Agent Skills actually trigger: lint fo… |
 | [Mandred009/Cosmo_Small_WAM](https://github.com/Mandred009/Cosmo_Small_WAM/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 4 | A 52M-parameter world-action model trained on one GPU: imagines futur… |
 | [Cojekt/LibreDental](https://github.com/Cojekt/LibreDental/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 1 | A sleek, fully open-source dental management platform built with mode… |
+| [Satwik-P28/Atlas](https://github.com/Satwik-P28/Atlas/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 1 | Atlas: The Evidence-First Financial Research Operating System. |
 | [Apich-Organization/rssn](https://github.com/Apich-Organization/rssn/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 0 | rssn is an open-source scientific computing library for Rust: a compu… |
 | [BootForm/in-app-feedback](https://github.com/BootForm/in-app-feedback/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 0 | A feedback screen for your Android or Flutter app with no backend: de… |
-| [HagegeR/telegram-devin-bridge](https://github.com/HagegeR/telegram-devin-bridge/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 0 | Run Devin AI sessions from Telegram — a FastAPI bridge mapping each c… |
 | _…and 81 more_ | | | |
 <!--PROJECTS:END-->
 
