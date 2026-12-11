@@ -36,7 +36,7 @@
 | [Mandred009/Cosmo_Small_WAM](https://github.com/Mandred009/Cosmo_Small_WAM/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 4 | A 52M-parameter world-action model trained on one GPU: imagines futur… |
 | [Satwik-P28/Atlas](https://github.com/Satwik-P28/Atlas/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 2 | Atlas: The Evidence-First Financial Research Operating System. |
 | [Cojekt/LibreDental](https://github.com/Cojekt/LibreDental/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 1 | A sleek, fully open-source dental management platform built with mode… |
-| [AlparKacso/kidvo](https://github.com/AlparKacso/kidvo/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 0 | Use AI wisely. Keep thinking for yourself. Free, open-source browser… |
+| [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 1 | Aesthetic, minimalist platform for learning Japanese inspired by Duol… |
 | _…and 83 more_ | | | |
 <!--PROJECTS:END-->
 
