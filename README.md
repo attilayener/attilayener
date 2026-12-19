@@ -31,10 +31,10 @@
 |:--|:-:|:-:|:--|
 | [tung1883/tdocs](https://github.com/tung1883/tdocs/pulls?q=is%3Apr+author%3Aattilayener) | 6 | 1 | Man-style documentation for any language or tool, in your terminal |
 | [hiero-ledger/hiero-sdk-js](https://github.com/hiero-ledger/hiero-sdk-js/pulls?q=is%3Apr+author%3Aattilayener) | 3 | 0 | A JavaScript/TypeScript SDK for Hiero: A Javascript toolkit for creat… |
+| [Satwik-P28/Atlas](https://github.com/Satwik-P28/Atlas/pulls?q=is%3Apr+author%3Aattilayener) | 2 | 1 | Atlas: The Evidence-First Financial Research Operating System. |
 | [TanbirRamim/skill-trigger-bench](https://github.com/TanbirRamim/skill-trigger-bench/pulls?q=is%3Apr+author%3Aattilayener) | 2 | 0 | Find out if your Claude Code / Agent Skills actually trigger: lint fo… |
 | [thanhdotien278/DocManS](https://github.com/thanhdotien278/DocManS/pulls?q=is%3Apr+author%3Aattilayener) | 2 | 0 | Open-source, self-hosted research management platform for academies,… |
 | [Mandred009/Cosmo_Small_WAM](https://github.com/Mandred009/Cosmo_Small_WAM/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 4 | A 52M-parameter world-action model trained on one GPU: imagines futur… |
-| [Satwik-P28/Atlas](https://github.com/Satwik-P28/Atlas/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 2 | Atlas: The Evidence-First Financial Research Operating System. |
 | [Cojekt/LibreDental](https://github.com/Cojekt/LibreDental/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 1 | A sleek, fully open-source dental management platform built with mode… |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3Aattilayener) | 1 | 1 | Aesthetic, minimalist platform for learning Japanese inspired by Duol… |
 | _…and 83 more_ | | | |
